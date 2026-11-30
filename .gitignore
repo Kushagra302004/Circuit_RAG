@@ -1,0 +1,35 @@
+# Python environments and build output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node dependencies and local build artifacts
+node_modules/
+dist/
+build/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Local application data, uploaded documents, indexes, and generated output
+data/
+uploads/
+output/
+tmp/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Local-only notes and generated evaluation reports
+PROJECT_NOTES.md
+eval_report.md
+eval_results.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

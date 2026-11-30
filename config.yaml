@@ -1,0 +1,21 @@
+# Non-secret local configuration. API keys stay in .env and are never stored here.
+data_dir: data/merged_index_2026-11-24
+collection_name: electronics_merged_20261124
+
+ollama:
+  base_url: http://127.0.0.1:11434
+  vision_model: gemma3:4b
+  embedding_model: nomic-embed-text:latest
+  answer_model: gemma3:4b
+
+retrieval:
+  candidate_limit: 12
+  final_limit: 5
+  adaptive_top_k: true
+  score_drop_threshold: 0.08
+  multi_query: false
+  query_variants: 2
+
+reranker:
+  provider: cohere
+  model: rerank-v3.5

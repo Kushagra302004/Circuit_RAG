@@ -1,0 +1,361 @@
+[
+  {
+    "id": "T01",
+    "category": "text",
+    "question": "What are the main blocks in a digital communication system, in signal-flow order?",
+    "expected_sources": [
+      {
+        "file": "DC NOTES-1.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "T02",
+    "category": "text",
+    "question": "What is the role of a channel encoder in digital communication?",
+    "expected_sources": [
+      {
+        "file": "DC NOTES-1.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "T03",
+    "category": "text",
+    "question": "Which pulse modulation methods are listed on page 3 under 'Introduction to Pulse Modulation'?",
+    "expected_sources": [
+      {
+        "file": "DC NOTES-1.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "T04",
+    "category": "text",
+    "question": "Under what condition does slope overload occur in delta modulation?",
+    "expected_sources": [
+      {
+        "file": "DC NOTES-1.pdf",
+        "pages": [
+          28
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "T05",
+    "category": "text",
+    "question": "State the Kraft-McMillan inequality and what it is used for.",
+    "expected_sources": [
+      {
+        "file": "DC Unit 4.pdf",
+        "pages": [
+          16
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "T06",
+    "category": "text",
+    "question": "How does the Huffman coding algorithm build a variable-length code?",
+    "expected_sources": [
+      {
+        "file": "DC Unit 4.pdf",
+        "pages": [
+          18
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "T07",
+    "category": "text",
+    "question": "Why is a matched filter considered optimum for detecting a known pulse in noise?",
+    "expected_sources": [
+      {
+        "file": "DC Unit 3 Part 1.pdf",
+        "pages": [
+          7
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "T08",
+    "category": "text",
+    "question": "What applications of AM, DSB-SC, SSB, and VSB are listed?",
+    "expected_sources": [
+      {
+        "file": "ANALOG COMMUNICATIONS notes-4-110.pdf",
+        "pages": [
+          44
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "TB01",
+    "category": "table",
+    "question": "Show the message-to-codeword mapping from the (7,4) Hamming code table.",
+    "expected_sources": [
+      {
+        "file": "DC Unit 4.pdf",
+        "pages": [
+          50
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "TB02",
+    "category": "table",
+    "question": "Show the syndrome-to-error-pattern lookup table for the (7,4) Hamming code.",
+    "expected_sources": [
+      {
+        "file": "DC Unit 4.pdf",
+        "pages": [
+          51
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "TB03",
+    "category": "table",
+    "question": "Summarize the AM versus FM comparison table, preserving the listed rows.",
+    "expected_sources": [
+      {
+        "file": "ANALOG COMMUNICATIONS notes-4-110.pdf",
+        "pages": [
+          69
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "TB04",
+    "category": "table",
+    "question": "Show the probabilities and codewords listed for the Huffman example.",
+    "expected_sources": [
+      {
+        "file": "DC Unit 4.pdf",
+        "pages": [
+          18
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "TB05",
+    "category": "table",
+    "question": "Compare PCM, delta modulation, adaptive delta modulation, and DPCM using the notes table.",
+    "expected_sources": [
+      {
+        "file": "DC NOTES-1.pdf",
+        "pages": [
+          32
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "TB06",
+    "category": "table",
+    "question": "What codeword-length sets are presented for Codes P, Q, and R? Format them as a table.",
+    "expected_sources": [
+      {
+        "file": "DC Unit 4.pdf",
+        "pages": [
+          17
+        ]
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "D01",
+    "category": "single_diagram",
+    "question": "Explain the successive-approximation ADC feedback diagram and name its main blocks.",
+    "expected_sources": [
+      {
+        "file": "DC 2.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "D02",
+    "category": "single_diagram",
+    "question": "Describe how the diode, capacitor, and resistor work in the envelope-detector circuit.",
+    "expected_sources": [
+      {
+        "file": "ANALOG COMMUNICATIONS notes-4-110.pdf",
+        "pages": [
+          14
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "D03",
+    "category": "single_diagram",
+    "question": "What components form the ring modulator and what signal does it generate?",
+    "expected_sources": [
+      {
+        "file": "ANALOG COMMUNICATIONS notes-4-110.pdf",
+        "pages": [
+          18
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "D04",
+    "category": "single_diagram",
+    "question": "What sequence of blocks does the PCM generator use from the band-limited analog input to the serial bit stream?",
+    "expected_sources": [
+      {
+        "file": "DC NOTES-1.pdf",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "D05",
+    "category": "single_diagram",
+    "question": "How does the FHSS transmitter/receiver use frequency hopping?",
+    "expected_sources": [
+      {
+        "file": "DC NOTES-1.pdf",
+        "pages": [
+          77
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "D06",
+    "category": "single_diagram",
+    "question": "What does the eye diagram show about timing margin and intersymbol interference?",
+    "expected_sources": [
+      {
+        "file": "DC Unit 3 Part 1.pdf",
+        "pages": [
+          20
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "MD01",
+    "category": "multiple_diagrams",
+    "question": "Compare selection combining and maximal-ratio combining using the receiver diagrams.",
+    "expected_sources": [
+      {
+        "file": "DC Unit 3 part 2.pdf",
+        "pages": [
+          35,
+          36
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "MD02",
+    "category": "multiple_diagrams",
+    "question": "Trace the superheterodyne receiver from RF input through IF processing to audio output, using the block diagrams.",
+    "expected_sources": [
+      {
+        "file": "ANALOG COMMUNICATIONS notes-4-110.pdf",
+        "pages": [
+          88,
+          98
+        ]
+      }
+    ],
+    "expected_diagram_sources": [
+      {
+        "file": "ANALOG COMMUNICATIONS notes-4-110.pdf",
+        "pages": [
+          88,
+          98
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "MD03",
+    "category": "multiple_diagrams",
+    "question": "Explain delta modulation using its circuit, tracking waveforms, and adaptive version.",
+    "expected_sources": [
+      {
+        "file": "DC NOTES-1.pdf",
+        "pages": [
+          24,
+          25,
+          27
+        ]
+      }
+    ],
+    "diagram_expected": true
+  },
+  {
+    "id": "N01",
+    "category": "not_in_pdfs",
+    "question": "What is the pin-by-pin pinout of the 741 operational amplifier?",
+    "expected_sources": [
+      {
+        "file": "",
+        "pages": []
+      }
+    ],
+    "diagram_expected": false
+  },
+  {
+    "id": "N02",
+    "category": "not_in_pdfs",
+    "question": "What is the exact thermal resistance and maximum junction temperature of the 2N2222 transistor?",
+    "expected_sources": [
+      {
+        "file": "",
+        "pages": []
+      }
+    ],
+    "diagram_expected": false
+  }
+]
